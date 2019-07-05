@@ -4,6 +4,6 @@ API 명세서
 
 BASE URL : wave-studio.ml:3000/api/
 
-* [회원관리](회원관리)
+* [회원관리](회원 관리)
 * [검색](검색)
 * [곡 업로드](https://github.com/wave-lab/project-wave-server/wiki/%EA%B3%A1-%EC%97%85%EB%A1%9C%EB%93%9C)
