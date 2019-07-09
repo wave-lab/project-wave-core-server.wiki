@@ -2,19 +2,19 @@
 | 메소드 | 현재 경로                             | 설명                     |
 | ------ | ------------------------------------- | ------------------------ |
 | POST   | /user/signup                          | 회원 가입                |
-| POST   | /user/emailCheck                      | 이메일 중복, 유효성 검사 |
+| GET    | /user/emailCheck?email={메일주소}     | 이메일 중복, 유효성 검사 |
 | GET    | /user/nicknameCheck?nickname={닉네임} | 닉네임 중복 확인         |
 | GET    | /user/signup/originArtist             | 선호 아티스트 전체 조회  |
 | POST   | /user/signin                          | 로그인                   |
 | POST   | /user/kakaoSignin                     | 카카오로그인             |
 # mypage
 
-| 메소드 | 현재 경로               | 설명                             |
-| ------ | ----------------------- | -------------------------------- |
-| GET    | /myPage                 | 마이 페이지 조회                 |
-| PUT    | /myPage                 | 마이 페이지 수정                 |
-| GET    | /myPage/artistPage      | 일반 유저가 아티스트 페이지 조회 |
-| GET    | /myPage/getPointHistory | 포인트 적립 내역 조회            |
+| 메소드 | 현재 경로            | 설명                             |
+| ------ | -------------------- | -------------------------------- |
+| GET    | /myPage              | 마이 페이지 조회                 |
+| PUT    | /myPage              | 마이 페이지 수정                 |
+| GET    | /myPage/artistPage   | 일반 유저가 아티스트 페이지 조회 |
+| GET    | /myPage/pointHistory | 포인트 적립 내역 조회            |
 
 # home
 
@@ -25,14 +25,14 @@
 | GET    | /home/top10        | Top10 차트 조회        |
 
 # defaultPlaylists
-| 메소드 | 현재 경로           | 설명                          |
-| ------ | ------------------- | ----------------------------- |
-| POST   | /default/history    | history 플레이리스트 생성     |
-| GET    | /default/history    | history 플레이리스트 조회     |
-| GET    | /default/rated      | 평가한 곡 플레이리스트 조회   |
+| 메소드 | 현재 경로          | 설명                          |
+| ------ | ------------------ | ----------------------------- |
+| POST   | /default/history   | history 플레이리스트 생성     |
+| GET    | /default/history   | history 플레이리스트 조회     |
+| GET    | /default/rated     | 평가한 곡 플레이리스트 조회   |
 | GET    | /default/rateReady | 평가 대기곡 플레이리스트 조회 |
-| GET    | /default/like       | 좋아요한 곡 플레이리스트 조회 |
-| GET    | /default/recommend  | 추천곡 플레이리스트 조회      |
+| GET    | /default/like      | 좋아요한 곡 플레이리스트 조회 |
+| GET    | /default/recommend | 추천곡 플레이리스트 조회      |
 # customPlaylists
 | 메소드 | 현재 경로                   | 설명                        |
 | ------ | --------------------------- | --------------------------- |
@@ -62,3 +62,7 @@
 | hitsScheduler       | 적중곡 판단 | 밤 12     |
 | rateReadyscheduler  | 평가 대기곡 | 낮 12시   |
 | rateStatusScheduler | 평가 적중곡 | 낮 12시   |
+
+
+
+
