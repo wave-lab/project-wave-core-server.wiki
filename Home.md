@@ -12,3 +12,4 @@ BASE URL : wave-studio.ml:3000/api/
 * [`/search` - 검색](검색)
 * [`/songs/*`- 곡 관리](https://github.com/wave-lab/project-wave-core-server/wiki/%EA%B3%A1-%EA%B4%80%EB%A6%AC)
 * [`/playlists/*` - 플레이리스트 관리](https://github.com/wave-lab/project-wave-core-server/wiki/%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B4%80%EB%A6%AC)
+* [`/default/*` - 기본플레이리스트 관리](기본플레이리스트관리)
