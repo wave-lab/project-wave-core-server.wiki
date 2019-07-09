@@ -30,7 +30,7 @@
 | POST   | /default/history    | history 플레이리스트 생성     |
 | GET    | /default/history    | history 플레이리스트 조회     |
 | GET    | /default/rated      | 평가한 곡 플레이리스트 조회   |
-| GET    | /default/rate-ready | 평가 대기곡 플레이리스트 조회 |
+| GET    | /default/rateReady | 평가 대기곡 플레이리스트 조회 |
 | GET    | /default/like       | 좋아요한 곡 플레이리스트 조회 |
 | GET    | /default/recommend  | 추천곡 플레이리스트 조회      |
 # customPlaylists
