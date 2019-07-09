@@ -6,7 +6,7 @@ BASE URL : wave-studio.ml:3000/api/
 
 * [`URI` - URI](URI)
 
-* [`/user/*` - 회원 관리](https://github.com/wave-lab/project-wave-server/wiki/회원-관리)
+* [`/user/*` - 회원 관리](회원-관리)
 * [`/home/*` - 홈 화면](https://github.com/wave-lab/project-wave-core-server/wiki/홈-화면)
 * [`/myPage/*` - 마이/아티스트 페이지 조회](https://github.com/wave-lab/project-wave-core-server/wiki/사용자-페이지-조회)
 * [`/search` - 검색](검색)
