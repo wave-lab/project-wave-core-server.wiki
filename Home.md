@@ -4,6 +4,8 @@ API 명세서
 
 BASE URL : wave-studio.ml:3000/api/
 
+* [`URI` - URI](URI)
+
 * [`/user/*` - 회원 관리](https://github.com/wave-lab/project-wave-server/wiki/회원-관리)
 * [`/mypage/*` - 사용자 페이지 조회](https://github.com/wave-lab/project-wave-core-server/wiki/사용자-페이지-조회)
 * [`/search` - 검색](검색)
