@@ -11,10 +11,10 @@
 
 | 메소드 | 현재 경로               | 설명                             |
 | ------ | ----------------------- | -------------------------------- |
-| GET    | /mypage                 | 마이 페이지 조회                 |
-| PUT    | /mypage                 | 마이 페이지 수정                 |
-| GET    | /mypage/artistpage      | 일반 유저가 아티스트 페이지 조회 |
-| GET    | /mypage/getPointHistory | 포인트 적립 내역 조회            |
+| GET    | /myPage                 | 마이 페이지 조회                 |
+| PUT    | /myPage                 | 마이 페이지 수정                 |
+| GET    | /myPage/artistPage      | 일반 유저가 아티스트 페이지 조회 |
+| GET    | /myPage/getPointHistory | 포인트 적립 내역 조회            |
 
 # home
 
