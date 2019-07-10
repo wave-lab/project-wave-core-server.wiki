@@ -5,6 +5,7 @@ API 명세서
 BASE URL : wave-studio.ml:8080/
 
 * [`API` - API](API)
+* [`API2` - API2](API2)
 
 * [`/home/*` - 홈 화면](홈-화면)
 * [`/search` - 검색](검색)
