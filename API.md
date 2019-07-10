@@ -52,7 +52,7 @@
 # search
 | 메소드 | 경로                                                         | 설명 |
 | ------ | ------------------------------------------------------------ | ---- |
-| GET    | /search?originArtistName=이름&artistName=이름&originTitle=제목 | 검색 |
+| GET    | /core/search?originArtistName=이름&artistName=이름&originTitle=제목 | 검색 |
 
 
 # scheduler
