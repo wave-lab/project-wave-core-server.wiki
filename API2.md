@@ -8,7 +8,7 @@
 | GET    | /pl/rateReady              | 평가 대기곡 리스트 조회 |
 | GET    | /pl/upload?status={status} | 업로드곡 리스트 조회    |
 | GET    | /core/users                | 사용자 페이지 조회      |
-|        |                            |                         |
+| GET    | /core/songs/{songIdx}      | 곡 조회                 |
 |        |                            |                         |
 |        |                            |                         |
 |        |                            |                         |
