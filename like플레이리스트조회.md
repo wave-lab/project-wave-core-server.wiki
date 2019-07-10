@@ -29,30 +29,85 @@ Authorization: Jwt Token Value
         "songList": [
             {
                 "genre": [
-                    "g6"
+                    "Ballad",
+                    "POP",
+                    "Acoustic",
+                    "Dance",
+                    "Hiphop",
+                    "R&B/Soul",
+                    "Rock",
+                    "etc"
                 ],
                 "mood": [
-                    "m6"
+                    "Exciting",
+                    "Mournful",
+                    "Romantic",
+                    "Sad",
+                    "Hip",
+                    "Calm",
+                    "Groovy",
+                    "Dreamy"
                 ],
-                "_id": "5d25baa414f0f71c24b85133",
-                "originTitle": "롤러코스터",
-                "userIdx": 103,
-                "coverArtistName": "석영현",
+                "_id": "5d25dea265d75d1598e5c440",
+                "originTitle": "업로드1",
+                "userIdx": 105,
+                "coverArtistName": "하리보냠냠",
                 "streamCount": 0,
                 "likeCount": 1,
-                "artwork": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1562721263387.jpg",
-                "originArtistIdx": 8,
-                "originArtistName": "알라딘",
-                "enrollTime": "2019-07-10T02:39:03.054Z",
-                "songUrl": "https://project-wave-1.s3.ap-northeast-2.amazonaws.com/Roller+Coaster_%EC%B2%AD%ED%95%98_320k.mp3",
-                "songComment": "이것은코멘트이다코멘트는코멘트야",
+                "artwork": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1562762905402.jpg",
+                "originArtistIdx": 1,
+                "originArtistName": "청하",
+                "enrollTime": null,
+                "songUrl": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1562762905454.mp3",
+                "songComment": "업업로로드드1",
                 "reportCount": 0,
-                "rateScore": 100,
-                "highlightTime": "1:34",
-                "songStatus": 1,
-                "uploadDate": "2019-07-10T01:14:24.000Z",
-                "deleteTime": "2019-07-17T01:14:24.000Z",
-                "rateUserCount": 20
+                "rateScore": 0,
+                "highlightTime": "0:34",
+                "songStatus": 0,
+                "uploadDate": "2019-07-10T12:48:34.077Z",
+                "deleteTime": "2019-07-17T12:48:34.077Z",
+                "rateUserCount": 0
+            },
+            {
+                "genre": [
+                    "Ballad",
+                    "POP",
+                    "Acoustic",
+                    "Dance",
+                    "Hiphop",
+                    "R&B/Soul",
+                    "Rock",
+                    "etc"
+                ],
+                "mood": [
+                    "Exciting",
+                    "Mournful",
+                    "Romantic",
+                    "Sad",
+                    "Hip",
+                    "Calm",
+                    "Groovy",
+                    "Dreamy"
+                ],
+                "_id": "5d25dea265d75d1598e5c43f",
+                "originTitle": "업로드1",
+                "userIdx": 105,
+                "coverArtistName": "하리보냠냠",
+                "streamCount": 0,
+                "likeCount": 1,
+                "artwork": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1562762905402.jpg",
+                "originArtistIdx": 1,
+                "originArtistName": "청하",
+                "enrollTime": null,
+                "songUrl": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1562762905454.mp3",
+                "songComment": "업업로로드드1",
+                "reportCount": 0,
+                "rateScore": 0,
+                "highlightTime": "0:34",
+                "songStatus": 0,
+                "uploadDate": "2019-07-10T12:48:34.077Z",
+                "deleteTime": "2019-07-17T12:48:34.077Z",
+                "rateUserCount": 0
             }
         ],
         "_id": "5d253f23f061683d225ff869",
@@ -61,7 +116,6 @@ Authorization: Jwt Token Value
         "userIdx": 105
     }
 }
-
 ```
 #### FAIL : 서버 오류
 ```json
