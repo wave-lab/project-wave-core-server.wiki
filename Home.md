@@ -2,7 +2,7 @@ Welcome to the WAVE api Server wiki!
 
 API 명세서
 
-BASE URL : wave-studio.ml:3000/api/
+BASE URL : wave-studio.ml:8080/
 
 * [`URI` - URI](URI)
 
