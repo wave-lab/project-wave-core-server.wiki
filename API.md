@@ -20,9 +20,9 @@
 
 | 메소드 | 현재 경로          | 설명                   |
 | ------ | ------------------ | ---------------------- |
-| GET    | /home/homeUserInfo | 홈의 유저 정보 조회    |
-| GET    | /home/homePlaylist | 홈의 플레이리스트 조회 |
-| GET    | /home/top10        | Top10 차트 조회        |
+| GET    | /pl/home/userInfo | 홈의 유저 정보 조회    |
+| GET    | /pl/home/playlist | 홈의 플레이리스트 조회 |
+| GET    | /pl/home/top10        | Top10 차트 조회        |
 
 # defaultPlaylists
 | 메소드 | 현재 경로          | 설명                          |
