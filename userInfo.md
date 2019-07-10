@@ -8,48 +8,41 @@
 
 ```json
 Content-Type: application/json
-Authorization: Jwt Token Value
+Authorization: Jwt Token Value(선택)
 ```
 
 ### 응답 바디
 
-#### 응답 성공
+#### 회원 유저 정보 조회 성공
 
-##### 홈 화면 상단 유저 정보 조회 성공
 ```json
 {
     "status": 200,
     "success": true,
     "message": "성공",
-    "data": [
-        {
-            "nickname": "waveYEJIN",
-            "hitSongCount": 72,
-            "rateSongCount": 5,
-            "totalPoint": 8400
-        }
-    ]
+    "data": {
+        "nickname": "하리보냠냠",
+        "hitSongCount": 0,
+        "rateSongCount": 0,
+        "totalPoint": 0,
+        "auth": true
+    }
 }
 ```
 
-#### 응답 실패
-
-##### 토큰 검증 실패
-
-```json
-{
-    "status": 403,
-    "success": false,
-    "message": "토큰값이 존재하지 않습니다."
-}
+#### 비회원 유저 정보 조회 성공
 
 ```
-
-##### 비회원일 경우
-```json
 {
-    "status": 404,
-    "success": false,
-    "message": "토큰과 일치하는 유저가 없습니다."
+    "status": 200,
+    "success": true,
+    "message": "성공",
+    "data": {
+        "nickname": "",
+        "hitSongCount": 0,
+        "rateSongCount": 0,
+        "totalPoint": 0,
+        "auth": false
+    }
 }
 ```
