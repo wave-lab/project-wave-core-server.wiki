@@ -11,8 +11,8 @@
 | GET    | /core/songs/{songIdx}      | 곡 조회                  |
 | GET    | /pl/home/userInfo          | 홈 화면 정보 조회        |
 | GET    | /pl/custom                 | 나만의 플레이리스트 조회 |
-|        |                            |                          |
-|        |                            |                          |
+| GET    | /core/search?              | 검색                     |
+| GET    | /pl/rated?status={status}  | 평가 완료곡 리스트 조회  |
 |        |                            |                          |
 |        |                            |                          |
 |        |                            |                          |
