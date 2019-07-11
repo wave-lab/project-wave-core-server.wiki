@@ -21,7 +21,7 @@ Prefix : /pl
 * [`/recommend` - 추천곡 리스트 조회](추천곡리스트조회)
 * [`/hits?status={status}` - 적중곡 리스트 조회](적중곡리스트조회)
 * [`/rateReady` - 평가 대기곡 리스트 조회](평가대기곡리스트조회)
-* [`/upload?status={status}` - 평가 대기곡 리스트 조회](평가대기곡리스트조회)
+* [`/upload?status={status}` - 업로드곡 리스트 조회](업로드곡리스트조회)
 
 * //////
 
