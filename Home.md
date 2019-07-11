@@ -19,7 +19,7 @@ Prefix : /pl
 
 * [`/top10` - top10 리스트 조회](top10리스트조회)
 * [`/recommend` - 추천곡 리스트 조회](추천곡리스트조회)
-* [`/hits?status={status}` - 추천곡 리스트 조회](추천곡리스트조회)
+* [`/hits?status={status}` - 적중곡 리스트 조회](적중곡리스트조회)
 
 
 * //////
