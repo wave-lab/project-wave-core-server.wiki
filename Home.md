@@ -14,6 +14,8 @@ Prefix : /core
 Playlist-Server
 Prefix : /pl
 
+* //////
+
 * [`API` - API](API)
 * [`/home/*` - 홈 화면](홈-화면)
 * [`/user/*` - 회원 관리](회원-관리)
