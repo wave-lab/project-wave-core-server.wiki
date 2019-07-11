@@ -30,6 +30,9 @@ Authorization: Json Web Token (선택)
                 "top10Thumbnail": "https://simjus3.s3.ap-northeast-2.amazonaws.com/1562761436466.jpg"
             },
             {
+                ..배열..
+            }
+            {
                 "_id": "5d2623a63529312714c5aa52",
                 "top10Category": "분위기",
                 "top10Name": "Dreamy",
