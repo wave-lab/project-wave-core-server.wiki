@@ -13,7 +13,7 @@
 | GET    | /pl/custom                                                   | 나만의 플레이리스트 조회 |
 | GET    | /core/search?originArtistName={?}&artistName={?}&originTitle={?} | 검색                     |
 | GET    | /pl/rated?status={status}                                    | 평가 완료곡 리스트 조회  |
-|        |                                                              |                          |
+| GET    | /pl/{playlistIdx}                                            | 플레이 리스트 곡 조회    |
 |        |                                                              |                          |
 |        |                                                              |                          |
 |        |                                                              |                          |
