@@ -12,6 +12,7 @@ Prefix : /core
 * [`/search` - 검색](검색)
 * [`/songs/{songIdx}` - 노래 조회](노래조회)
 * [`/users` - 사용자 조회](사용자조회)
+* ['/userInfo' - 홈 화면 정보 조회](홈화면정보조회)
 
 Playlist-Server
 Prefix : /pl
