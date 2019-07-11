@@ -10,6 +10,7 @@ Core-Server
 Prefix : /core
 
 * [`/search` - 검색](검색)
+* [`/songs/{songIdx}` - 노래 조회](노래조회)
 
 Playlist-Server
 Prefix : /pl
