@@ -32,5 +32,4 @@ Prefix : /pl
 * [`/songs/*`- 곡 관리](곡-관리)
 * [`/default/*` - 기본 플레이리스트 관리](기본-플레이리스트-관리)
 * [`/custom/*` - 커스텀 플레이리스트 관리](커스텀-플레이리스트-관리)
-
 * [`mood, genre` - 장르, 분위기 인덱스 정보](https://github.com/wave-lab/project-wave-core-server/wiki/mood,-genre-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%A0%95%EB%B3%B4)
