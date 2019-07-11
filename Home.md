@@ -1,15 +1,21 @@
-Welcome to the WAVE api Server wiki!
+Welcome to the WAVE api wiki!
 
 API 명세서
 
 BASE URL : wave-studio.ml:8080/
 
-* [`API` - API](API)
 * [`API2` - API2](API2)
 
-* [`/home/*` - 홈 화면](홈-화면)
+Core-Server
+Prefix : /core
+
 * [`/search` - 검색](검색)
-* 
+
+Playlist-Server
+Prefix : /pl
+
+* [`API` - API](API)
+* [`/home/*` - 홈 화면](홈-화면)
 * [`/user/*` - 회원 관리](회원-관리)
 * [`/myPage/*` - 마이/아티스트 페이지 조회](마이-아티스트-페이지-조회)
 * [`/songs/*`- 곡 관리](곡-관리)
