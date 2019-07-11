@@ -20,7 +20,7 @@
 | GET    | /core/users/{userIdx}/pl/custom                              | 사용자 플레이리스트 조회          |
 | GET    | /core/users/emailCheck?email={email}                         | 이메일 인증                       |
 | GET    | /core/users/nicknameCheck?nickname={nickname}                | 닉네임 중복 검사                  |
-|        |                                                              |                                   |
+| GET    | /core/originArtist                                           | 원곡 가수 조회                    |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
