@@ -17,6 +17,8 @@ Prefix : /core
 Playlist-Server
 Prefix : /pl
 
+* [`/top10` - top10 리스트 조회](top10리스트조회)
+
 * //////
 
 * [`API` - API](API)
