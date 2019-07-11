@@ -15,6 +15,7 @@ Prefix : /core
 * [`/users/{userIdx}` - 사용자(아티스트) 조회](아티스트조회)
 * [`/users/emailCheck?email={email}` - 이메일 인증](이메일인증)
 * [`/userInfo` - 홈 화면 정보 조회](홈화면정보조회)
+* [`/originArtist` - 원곡 가수 조회](원곡가수조회)
 
 Playlist-Server
 Prefix : /pl
