@@ -22,8 +22,8 @@
 | GET    | /core/users/nicknameCheck?nickname={nickname}                | 닉네임 중복 검사                  |
 | GET    | /core/originArtist                                           | 원곡 가수 조회                    |
 | POST   | /core/signup                                                 | 회원 가입                         |
-|        |                                                              |                                   |
-|        |                                                              |                                   |
+| POST   | /core/songs                                                  | 노래 업로드                       |
+| POST   | /core/signin                                                 | 로그인                            |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
