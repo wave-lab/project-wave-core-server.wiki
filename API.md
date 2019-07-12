@@ -1,4 +1,4 @@
-# API
+# 완료된 API
 | 메소드 | 경로                                                         | 설명                              |
 | ------ | ------------------------------------------------------------ | --------------------------------- |
 | GET    | /pl/top10                                                    | top10 리스트 조회                 |
@@ -14,7 +14,7 @@
 | GET    | /pl/custom                                                   | 나만의 플레이리스트 조회          |
 | GET    | /core/search?originArtistName={?}&artistName={?}&originTitle={?} | 검색                              |
 | GET    | /pl/rated?status={status}                                    | 평가 완료곡 리스트 조회           |
-| GET    | /pl/{playlistIdx}                                            | 플레이 리스트 곡 조회             |
+| GET    | /pl/playlists/{playlistIdx}                                  | 플레이 리스트 곡 조회             |
 | GET    | /core/users/{userIdx}/pl/upload                              | 사용자 곡 조회                    |
 | GET    | /core/users/{userIdx}/pl/likes                               | 사용자 좋아요 곡 조회             |
 | GET    | /core/users/{userIdx}/pl/custom                              | 사용자 플레이리스트 조회          |
@@ -30,11 +30,3 @@
 |        |                                                              |                                   |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
-
-# scheduler
-| 이름                | 설명        | 작동 시간 |
-| ------------------- | ----------- | --------- |
-| top10scheduler      | top10 선정  | 매 시간   |
-| hitsScheduler       | 적중곡 판단 | 밤 12     |
-| rateReadyscheduler  | 평가 대기곡 | 낮 12시   |
-| rateStatusScheduler | 평가 적중곡 | 낮 12시   |
