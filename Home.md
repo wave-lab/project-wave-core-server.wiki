@@ -4,7 +4,7 @@ API 명세서
 
 BASE URL : wave-studio.ml:8080/
 
-* [`API2` - API2](API2)
+* [`API` - API](API2)
 
 Core-Server
 Prefix : /core
@@ -34,8 +34,6 @@ Prefix : /pl
 
 * [`장르, 분위기 정보` - 장르, 분위기 정보](장르분위기정보)
 
-
-* [`API` - API](API)
 * [`/home/*` - 홈 화면](홈-화면)
 * [`/user/*` - 회원 관리](회원-관리)
 * [`/myPage/*` - 마이/아티스트 페이지 조회](마이-아티스트-페이지-조회)
