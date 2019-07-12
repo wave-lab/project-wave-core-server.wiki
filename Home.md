@@ -44,3 +44,4 @@ Prefix : /pl
 * [`/songs/{songIdx/streaming` - 곡 스트리밍 카운트](https://github.com/wave-lab/project-wave-core-server/wiki/%EA%B3%A1-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B9%B4%EC%9A%B4%ED%8A%B8)
 * [`/songs/{songIdx}/like` - 좋아요](좋아요)
 * [`/songs/{songIdx}/like` - 좋아요 취소](좋아요취소)
+* [`/history' - history 플레이 리스트 조회](history플레이리스트조회)
