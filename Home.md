@@ -6,6 +6,7 @@ BASE URL : wave-studio.ml:8080/
 
 * [`API` - API](API)
 * [`/routes` - API Gateway 라우팅 정보](라우팅정보)
+* [`장르, 분위기 정보` - 장르, 분위기 정보](장르분위기정보)
 
 Core-Server
 Prefix : /core
@@ -38,8 +39,6 @@ Prefix : /pl
 * [`/likes` - 좋아요 곡 조회](좋아요곡조회)
 
 이전 문서
-
-* [`장르, 분위기 정보` - 장르, 분위기 정보](장르분위기정보)
 
 * [`/home/*` - 홈 화면](홈-화면)
 * [`/user/*` - 회원 관리](회원-관리)
