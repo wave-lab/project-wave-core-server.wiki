@@ -15,12 +15,13 @@
 | GET    | /core/search?originArtistName={?}&artistName={?}&originTitle={?} | 검색                              |
 | GET    | /pl/rated?status={status}                                    | 평가 완료곡 리스트 조회           |
 | GET    | /pl/{playlistIdx}                                            | 플레이 리스트 곡 조회             |
-| GET    | /core/users/{userIdx}/pl/upload                              | 사용자 업로드 곡 조회                    |
+| GET    | /core/users/{userIdx}/pl/upload                              | 사용자 곡 조회                    |
 | GET    | /core/users/{userIdx}/pl/likes                               | 사용자 좋아요 곡 조회             |
 | GET    | /core/users/{userIdx}/pl/custom                              | 사용자 플레이리스트 조회          |
 | POST   | /core/users/emailCheck                                       | 이메일 인증                       |
 | GET    | /core/users/nicknameCheck?nickname={nickname}                | 닉네임 중복 검사                  |
 | GET    | /core/originArtist                                           | 원곡 가수 조회                    |
+| POST   | /core/users                                                  | 회원 가입                         |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
@@ -29,4 +30,4 @@
 |        |                                                              |                                   |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
-|        |                                                              |                                   |
+
