@@ -5,6 +5,7 @@ API 명세서
 BASE URL : wave-studio.ml:8080/
 
 * [`API` - API](API)
+* [`/routes` - API Gateway 라우팅 정보](라우팅정보)
 
 Core-Server
 Prefix : /core
