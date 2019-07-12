@@ -37,6 +37,7 @@ Prefix : /pl
 * [`/custom` - 나만의 플레이리스트 조회](나만의플레이리스트조회)
 * [`/playlists/{playlistIdx}` - 플레이리스트 곡 조회](플레이리스트곡조회)
 * [`/likes` - 좋아요 곡 조회](좋아요곡조회)
+* [`/rated?status={status}` - 평가완료 곡 조회](평가완료곡조회)
 * [`/manage` - 플레이리스트 추가](https://github.com/wave-lab/project-wave-core-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EA%B0%80)
 * [`/manage/:playlistIdx` - 플레이리스트 삭제](https://github.com/wave-lab/project-wave-core-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 * [`/songs/{songIdx}/rate` - 곡 평가](곡평가)
