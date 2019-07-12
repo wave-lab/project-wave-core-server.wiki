@@ -19,7 +19,7 @@ Prefix : /core
 * [`/originArtist` - 원곡 가수 조회](원곡가수조회)
 * [`/signup` - 회원 가입](회원가입)
 * [`/signin` - 로그인](로그인)
-* ['/songs` - 노래 업로드](노래업로드)
+* [`/songs` - 노래 업로드](노래업로드)
 
 Playlist-Server
 Prefix : /pl
