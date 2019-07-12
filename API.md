@@ -4,7 +4,7 @@
 | POST   | /user/signup                          | 회원 가입                |
 | GET    | /user/emailCheck?email={메일주소}     | 이메일 중복, 유효성 검사 |
 | GET    | /user/nicknameCheck?nickname={닉네임} | 닉네임 중복 확인         |
-| GET    | /user/signup/originArtist             | 선호 아티스트 전체 조회  |
+| GET    | /user/originArtist             | 선호 아티스트 전체 조회  |
 | POST   | /user/signin                          | 로그인                   |
 | POST   | /user/kakaoSignin                     | 카카오로그인             |
 # mypage
