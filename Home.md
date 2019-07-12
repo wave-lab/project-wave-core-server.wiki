@@ -32,6 +32,7 @@ Prefix : /pl
 * [`/hits?status={status}` - 적중곡 리스트 조회](적중곡리스트조회)
 * [`/rateReady` - 평가 대기곡 리스트 조회](평가대기곡리스트조회)
 * [`/upload?status={status}` - 업로드곡 리스트 조회](업로드곡리스트조회)
+* [`/custom` - 나만의 플레이리스트 조회](나만의플레이리스트조회)
 * [`/playlists/{playlistIdx}` - 플레이리스트 곡 조회](플레이리스트곡조회)
 
 이전 문서
