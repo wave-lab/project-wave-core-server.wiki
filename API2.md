@@ -30,3 +30,11 @@
 |        |                                                              |                                   |
 |        |                                                              |                                   |
 |        |                                                              |                                   |
+
+# scheduler
+| 이름                | 설명        | 작동 시간 |
+| ------------------- | ----------- | --------- |
+| top10scheduler      | top10 선정  | 매 시간   |
+| hitsScheduler       | 적중곡 판단 | 밤 12     |
+| rateReadyscheduler  | 평가 대기곡 | 낮 12시   |
+| rateStatusScheduler | 평가 적중곡 | 낮 12시   |
