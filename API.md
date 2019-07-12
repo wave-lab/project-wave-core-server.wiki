@@ -1,60 +1,35 @@
-# user
-| 메소드 | 현재 경로                             | 설명                     |
-| ------ | ------------------------------------- | ------------------------ |
-| POST   | /user/signup                          | 회원 가입                |
-| GET    | /user/emailCheck?email={메일주소}     | 이메일 중복, 유효성 검사 |
-| GET    | /user/nicknameCheck?nickname={닉네임} | 닉네임 중복 확인         |
-| GET    | /user/signup/originArtist             | 선호 아티스트 전체 조회  |
-| POST   | /user/signin                          | 로그인                   |
-| POST   | /user/kakaoSignin                     | 카카오로그인             |
-# mypage
-
-| 메소드 | 현재 경로            | 설명                             |
-| ------ | -------------------- | -------------------------------- |
-| GET    | /myPage              | 마이 페이지 조회                 |
-| PUT    | /myPage              | 마이 페이지 수정                 |
-| GET    | /myPage/artistPage   | 일반 유저가 아티스트 페이지 조회 |
-| GET    | /myPage/pointHistory | 포인트 적립 내역 조회            |
-
-# home
-
-| 메소드 | 현재 경로          | 설명                   |
-| ------ | ------------------ | ---------------------- |
-| GET    | /pl/home/userInfo | 홈의 유저 정보 조회    |
-| GET    | /pl/home/playlist | 홈의 플레이리스트 조회 |
-| GET    | /pl/top10        | Top10 차트 조회        |
-
-# defaultPlaylists
-| 메소드 | 현재 경로          | 설명                          |
-| ------ | ------------------ | ----------------------------- |
-| POST   | /default/history   | history 플레이리스트 생성     |
-| GET    | /default/history   | history 플레이리스트 조회     |
-| GET    | /default/rated     | 평가한 곡 플레이리스트 조회   |
-| GET    | /default/rateReady | 평가 대기곡 플레이리스트 조회 |
-| GET    | /default/like      | 좋아요한 곡 플레이리스트 조회 |
-| GET    | /pl/recommend | 추천곡 플레이리스트 조회      |
-| GET    | /pl/hits | 적중곡 플레이리스트 조회      |
-# customPlaylists
-| 메소드 | 현재 경로                   | 설명                        |
-| ------ | --------------------------- | --------------------------- |
-| GET    | /custom/songs/:playlistIdx  | 플레이리스트 곡 리스트 조회 |
-| POST   | /custom/songs               | 플레이리스트에 곡 추가      |
-| DELETE | /custom/songs               | 플레이리스트에서 곡 삭제    |
-| POST   | /custom/manage              | 플레이리스트 생성           |
-| DELETE | /custom/manage/:playlistIdx | 플레이리스트 삭제           |
-| GET    | /custom/myPlaylist          | 보관함 플레이리스트 조회    |
-# songs
-| 메소드 | 현재 경로             | 설명           |
-| ------ | --------------------- | -------------- |
-| POST   | /songs/upload         | 곡 업로드      |
-| POST   | /songs/like           | 곡 좋아요      |
-| DELETE | /songs/{songIdx}/like | 곡 좋아요 취소 |
-| POST   | /songs/{songIdx}/rate | 곡 평가        |
-# search
-| 메소드 | 경로                                                         | 설명 |
-| ------ | ------------------------------------------------------------ | ---- |
-| GET    | /core/search?originArtistName=이름&artistName=이름&originTitle=제목 | 검색 |
-
+# API
+| 메소드 | 경로                                                         | 설명                              |
+| ------ | ------------------------------------------------------------ | --------------------------------- |
+| GET    | /pl/top10                                                    | top10 리스트 조회                 |
+| GET    | /pl/recommend                                                | 추천곡 리스트 조회                |
+| GET    | /pl/hits?status={status}                                     | 적중곡 리스트 조회                |
+| GET    | /pl/rateReady                                                | 평가 대기곡 리스트 조회           |
+| GET    | /pl/upload?status={status}                                   | 업로드곡 리스트 조회              |
+| GET    | /pl/likes                                                    | 좋아요곡 리스트 조회              |
+| GET    | /core/users                                                  | 사용자 조회                       |
+| GET    | /core/users/{userIdx}                                        | 사용자 조회(아티스트 페이지 조회) |
+| GET    | /core/songs/{songIdx}                                        | 곡 조회                           |
+| GET    | /pl/home/userInfo                                            | 홈 화면 정보 조회                 |
+| GET    | /pl/custom                                                   | 나만의 플레이리스트 조회          |
+| GET    | /core/search?originArtistName={?}&artistName={?}&originTitle={?} | 검색                              |
+| GET    | /pl/rated?status={status}                                    | 평가 완료곡 리스트 조회           |
+| GET    | /pl/{playlistIdx}                                            | 플레이 리스트 곡 조회             |
+| GET    | /core/users/{userIdx}/pl/upload                              | 사용자 곡 조회                    |
+| GET    | /core/users/{userIdx}/pl/likes                               | 사용자 좋아요 곡 조회             |
+| GET    | /core/users/{userIdx}/pl/custom                              | 사용자 플레이리스트 조회          |
+| POST   | /core/users/emailCheck                                       | 이메일 인증                       |
+| GET    | /core/users/nicknameCheck?nickname={nickname}                | 닉네임 중복 검사                  |
+| GET    | /core/originArtist                                           | 원곡 가수 조회                    |
+| POST   | /core/signup                                                 | 회원 가입                         |
+| POST   | /core/songs                                                  | 노래 업로드                       |
+| POST   | /core/signin                                                 | 로그인                            |
+|        |                                                              |                                   |
+|        |                                                              |                                   |
+|        |                                                              |                                   |
+|        |                                                              |                                   |
+|        |                                                              |                                   |
+|        |                                                              |                                   |
 
 # scheduler
 | 이름                | 설명        | 작동 시간 |
@@ -63,7 +38,3 @@
 | hitsScheduler       | 적중곡 판단 | 밤 12     |
 | rateReadyscheduler  | 평가 대기곡 | 낮 12시   |
 | rateStatusScheduler | 평가 적중곡 | 낮 12시   |
-
-
-
-
