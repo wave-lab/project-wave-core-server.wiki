@@ -38,9 +38,9 @@ Prefix : /pl
 * [`/playlists/{playlistIdx}` - 플레이리스트 곡 조회](플레이리스트곡조회)
 * [`/likes` - 좋아요 곡 조회](좋아요곡조회)
 
-이전 문서
-
-* [`/myPage/*` - 마이/아티스트 페이지 조회](마이-아티스트-페이지-조회)
-* [`/songs/*`- 곡 관리](곡-관리)
-* [`/default/*` - 기본 플레이리스트 관리](기본-플레이리스트-관리)
-* [`/custom/*` - 커스텀 플레이리스트 관리](커스텀-플레이리스트-관리)
+* [`/manage` - 플레이리스트 추가](https://github.com/wave-lab/project-wave-core-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EA%B0%80)
+* [`/manage/:playlistIdx` - 플레이리스트 삭제](https://github.com/wave-lab/project-wave-core-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
+* [`/songs/{songIdx}/rate` - 곡 평가](곡평가)
+* [`/songs/{songIdx/streaming` - 곡 스트리밍 카운트](https://github.com/wave-lab/project-wave-core-server/wiki/%EA%B3%A1-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B9%B4%EC%9A%B4%ED%8A%B8)
+* [`/songs/{songIdx}/like` - 좋아요](좋아요)
+* [`/songs/{songIdx}/like` - 좋아요 취소](좋아요취소)
