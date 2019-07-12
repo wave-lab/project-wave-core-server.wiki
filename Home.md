@@ -14,8 +14,10 @@ Prefix : /core
 * [`/users` - 사용자 조회](사용자조회)
 * [`/users/{userIdx}` - 사용자(아티스트) 조회](아티스트조회)
 * [`/users/emailCheck` - 이메일 인증](이메일인증)
+* [`/users/nicknameCheck?nickname={nickname}` - 닉네임 중복 검사](닉네임중복검사)
 * [`/userInfo` - 홈 화면 정보 조회](홈화면정보조회)
 * [`/originArtist` - 원곡 가수 조회](원곡가수조회)
+* [`/signup` - 회원 가입](회원가입)
 
 Playlist-Server
 Prefix : /pl
