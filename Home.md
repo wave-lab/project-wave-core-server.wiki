@@ -25,6 +25,10 @@ Prefix : /core
 * [`/signup` - 회원 가입](회원가입)
 * [`/signin` - 로그인](로그인)
 * [`/songs` - 노래 업로드](노래업로드)
+* [`/songs/{songIdx}/rate` - 곡 평가](곡평가)
+* [`/songs/{songIdx/streaming` - 곡 스트리밍 카운트](https://github.com/wave-lab/project-wave-core-server/wiki/%EA%B3%A1-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B9%B4%EC%9A%B4%ED%8A%B8)
+* [`/songs/{songIdx}/like` - 좋아요](좋아요)
+* [`/songs/{songIdx}/like` - 좋아요 취소](좋아요취소)
 
 Playlist-Server
 Prefix : /pl
@@ -40,8 +44,4 @@ Prefix : /pl
 * [`/rated?status={status}` - 평가완료 곡 조회](평가완료곡조회)
 * [`/manage` - 플레이리스트 추가](https://github.com/wave-lab/project-wave-core-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EA%B0%80)
 * [`/manage/:playlistIdx` - 플레이리스트 삭제](https://github.com/wave-lab/project-wave-core-server/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
-* [`/songs/{songIdx}/rate` - 곡 평가](곡평가)
-* [`/songs/{songIdx/streaming` - 곡 스트리밍 카운트](https://github.com/wave-lab/project-wave-core-server/wiki/%EA%B3%A1-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%B9%B4%EC%9A%B4%ED%8A%B8)
-* [`/songs/{songIdx}/like` - 좋아요](좋아요)
-* [`/songs/{songIdx}/like` - 좋아요 취소](좋아요취소)
 * [`/history` - history 플레이 리스트 조회](history플레이리스트조회)
