@@ -20,7 +20,6 @@ Prefix : /core
 * [`/users/{userIdx}/pl/custom` - 사용자(아티스트) 플레이리스트 조회](아티스트플레이리스트조회)
 * [`/users/emailCheck` - 이메일 인증](이메일인증)
 * [`/users/nicknameCheck?nickname={nickname}` - 닉네임 중복 검사](닉네임중복검사)
-* [`/userInfo` - 홈 화면 정보 조회](홈화면정보조회)
 * [`/originArtist` - 원곡 가수 조회](원곡가수조회)
 * [`/signup` - 회원 가입](회원가입)
 * [`/signin` - 로그인](로그인)
